@@ -5,7 +5,17 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/accounts/accounts/pom.xml" />
+        <option value="$USER_HOME$/Downloads/microservices-4.1.0/microservices-4.1.0/section2/cards/pom.xml" />
+        <option value="$USER_HOME$/Downloads/microservices-4.1.0/microservices-4.1.0/section2/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/../cards/pom.xml" />
+        <option value="$PROJECT_DIR$/../loans/pom.xml" />
       </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$USER_HOME$/Downloads/microservices-4.1.0/microservices-4.1.0/section2/cards/pom.xml" />
+        <option value="$USER_HOME$/Downloads/microservices-4.1.0/microservices-4.1.0/section2/loans/pom.xml" />
+      </set>
     </option>
   </component>
   <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="openjdk-25" project-jdk-type="JavaSDK">
