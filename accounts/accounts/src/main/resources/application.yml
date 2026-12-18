@@ -17,7 +17,21 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
+  profiles:
+    active:
+     - "qa"
 
 logging:
   pattern:
     console: "${CONSOLE_LOG_PATTERN:%green(%d{HH:mm:ss.SSS}) %blue(%-5level) %red([%thread]) %yellow(%logger{15}) - %cyan(%msg%n)}"
+
+build-version: "1.0.0"
+
+accounts:
+  message: "Welcome to EazyBank Accounts Local-Service"
+  contactDetails:
+    name: "EazyBank Local-Developer"
+    email: "vh-local@eazyBank.com"
+  onCallSupport:
+    - "800-123-453"
+    - "800-123-454"
